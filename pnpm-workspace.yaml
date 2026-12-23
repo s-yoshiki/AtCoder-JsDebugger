@@ -30,5 +30,5 @@ catalog:
   'react-router': ^8.5.5
   'tailwind-merge': ^3.7.3
   'tailwindcss': '^4.3.5'
-  'typescript': ^7.1.2
+  'typescript': ^6.0.3
   'vite': ^8.4.5
